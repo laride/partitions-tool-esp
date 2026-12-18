@@ -191,9 +191,7 @@ function formatSize(n: number): string {
               <td>
                 <code>{{ formatHex(entry.offset) }}</code>
               </td>
-              <td>
-                <code>{{ formatHex(entry.size) }}</code> ({{ formatSize(entry.size) }})
-              </td>
+              <td><code>{{ formatHex(entry.size) }}</code> ({{ formatSize(entry.size) }})</td>
               <td>
                 <span v-if="entry.encrypted" class="badge">{{
                   t('partitionTable.encrypted')

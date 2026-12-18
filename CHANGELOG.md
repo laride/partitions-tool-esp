@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.1] - 2026-12-18
+
+### Changed
+
+- Updated runtime, development, and demo dependencies, including pnpm, Vite, Vue, and Vue I18n.
+- Updated transitive demo dependencies to address reported security vulnerabilities.
+
+### Fixed
+
+- Made the demo Vite configuration compatible with the native config loader.
+
 ## [0.2.0] - 2026-07-07
 
 This version includes minor API adjustments and is not backward compatible with previous versions.
@@ -45,6 +56,7 @@ First usable release.
 
 Due to a CI issue, `0.1.0` was not published correctly to `npmjs.com`, so `0.1.1` became the first available release.
 
+[0.2.1]: https://github.com/laride/partitions-tool-esp/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/laride/partitions-tool-esp/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/laride/partitions-tool-esp/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/laride/partitions-tool-esp/releases/tag/v0.1.1
